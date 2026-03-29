@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "gomme-bingo",
+	"version": "${version}",
+	"name": "Gomme Bingo",
+	"description": "Diese Mod ist dafür da, damit man in Gomme-Bingo sich Shortcuts erstellen kann.",
+	"authors": [
+		"nice_brother"
+	],
+	"contact": {
+		"homepage": "https://nicebrother.de",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/gomme-bingo/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"de.nicebrother.gommemod.GommeBingo"
+		],
+		"client": [
+			"de.nicebrother.gommemod.GommeBingoClient"
+		],
+		"fabric-datagen": [
+			"de.nicebrother.gommemod.GommeBingoDataGenerator"
+		]
+	},
+	"mixins": [
+		"gomme-bingo.mixins.json",
+		{
+			"config": "gomme-bingo.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
