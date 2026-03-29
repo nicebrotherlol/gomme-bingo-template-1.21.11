@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "gomme-bingo",
-	"version": "${version}",
+	"version": "1.0.0",
 	"name": "Gomme Bingo",
 	"description": "Diese Mod ist dafür da, damit man in Gomme-Bingo sich Shortcuts erstellen kann.",
 	"authors": [
@@ -9,11 +9,11 @@
 	],
 	"contact": {
 		"homepage": "https://nicebrother.de",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/nicebrotherlol/gomme-bingo-template-1.21.11"
 	},
 	"license": "MIT",
 	"icon": "assets/gomme-bingo/icon.png",
-	"environment": "*",
+	"environment": "client",
 	"entrypoints": {
 		"main": [
 			"de.nicebrother.gommemod.GommeBingo"
